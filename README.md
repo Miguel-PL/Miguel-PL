@@ -62,4 +62,4 @@ Aplicación web con catálogo de productos, carrito, pedidos y gestión de usuar
 ## Contacto
 
 - GitHub: [@Miguel-PL](https://github.com/Miguel-PL)
-- [LinkedIn](https://www.linkedin.com/in/mipel)
+- LinkedIn: [LinkedIn](https://www.linkedin.com/in/mipel)
